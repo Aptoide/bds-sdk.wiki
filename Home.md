@@ -6,7 +6,6 @@ The BDS SDK gives you the possibility to integrate on your application, transact
 ## Abstract
 
 This tutorial will guide you through the process of adding the BDS SDK as a dependency on your project.
-Then you can **check our wiki page [User Acquisition SDK](https://github.com/AppStoreFoundation/asf-sdk/wiki/User-Acquisition-SDK) for more details**
 
 The integration should be simple enough to be done in under 10 minutes. If this is not the case for 
 you, let us know. **The SDK is able to work in the mainnet**. You can still use the Ropsten test 
