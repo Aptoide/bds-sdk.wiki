@@ -63,9 +63,34 @@ dependencies {
     api 'com.blockchainds:appcoins:0.4.7.21b'
 }
 ```
+## Getting Started
+
+To integrate the User Acquisition SDK, you only need to create an instance of the _AdsSdk_ interface.
+In the sample code, we create an instance of the User Acquisition SDK interface in the _Application_ class . Afterwards you only need to initialise the proof-of-attention (PoA) process.
+
+```
+  private static AppCoinsAds adsSdk;
+
+  @Override public void onCreate() {
+    super.onCreate();
+
+    adsSdk = new AppCoinsAdsBuilder()
+        .createAdvertisementSdk(this);
+    try {
+      adsSdk.init(this);
+    } catch (PackageManager.NameNotFoundException e) {
+      e.printStackTrace();
+    }
+  }
+
+```
+
+Please note that the calling of the _init()_ is required to be done as soon as possible. For that reason, we recommend doing it on the _onCreate()_ of the _Application_ class so the SDK is aware of the application's Activities life cycle.
+
+After the SDK configuration and initialisation, and as soon as any Activity or your application is started, the SDK will be able to detect when your application is in the foreground and will handle the proof-of-attention (PoA) process.
 
 ## Size
-As of version [0.4.6.20b](https://bintray.com/blockchainds/bds/appcoins-ads/0.4.6.20b), SDK weight is approximately as follows:
+As of version [0.4.7.21b](https://bintray.com/blockchainds/bds/appcoins-ads/0.4.7.21b), SDK weight is approximately as follows:
 
 - SDK aar only (without dependencies) - 18KB.
 
