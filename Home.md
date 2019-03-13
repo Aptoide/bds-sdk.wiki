@@ -91,9 +91,9 @@ After the SDK configuration and initialisation, and as soon as any Activity or y
 ## Size
 As of version [0.4.7.21b](https://bintray.com/blockchainds/bds/appcoins-ads/0.4.7.21b), SDK weight is approximately as follows:
 
-- SDK aar only (without dependencies) - 18KB.
+- SDK aar only - 35.51KB.
 
 App size increment after adding sdk (assuming no dependencies in common):
 
-- Without Proguard: 4.5MB.
-- With Proguard: 3.5MB.
+- Without Proguard: 4.9MB.
+- With Proguard: 2.6MB.
